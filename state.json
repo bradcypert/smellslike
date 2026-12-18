@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1797543169,
+  "last_run_timestamp": 1797562294,
   "posted_items": [
     {
       "id": "yt:video:sxA-n5FGh1M",
@@ -12,6 +12,10 @@
     {
       "id": "https://www.bradcypert.com/arc-is-pretty-freaking-good/",
       "posted_at": 1795741861
+    },
+    {
+      "id": "tag:blog.golang.org,2013:blog.golang.org/go-256ecc-pqc",
+      "posted_at": 1797562293
     }
   ]
 }
