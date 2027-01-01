@@ -1,5 +1,5 @@
 {
-  "last_run_timestamp": 1798776765,
+  "last_run_timestamp": 1798844208,
   "posted_items": [
     {
       "id": "tag:blog.golang.org,2013:blog.golang.org/go-256ecc-pqc",
@@ -12,6 +12,10 @@
     {
       "id": "yt:video:_oaMqsaFZJA",
       "posted_at": 1798757576
+    },
+    {
+      "id": "https://www.bradcypert.com/build-your-own-garbage-collector/",
+      "posted_at": 1798844205
     },
     {
       "id": "yt:video:XETE-AlhPc8",
